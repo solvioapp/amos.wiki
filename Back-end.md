@@ -1,6 +1,60 @@
-Welcome to the amos wiki!
+# AMOS Backend
 
-User
-Topic
-Resources
-Amos Game
+# API `/api/`
+
+Version: `v1`
+
+#### Response Structure
+```json
+{
+    "success": true,        // true or false | boolean
+    "statusCode": 200,      // Follow [HTTP Status Code](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
+    "data": {},             // Object
+    "errors": {},           // Object
+    "message": "Message"    // String
+}
+```
+
+[Postman Collection](https://documenter.getpostman.com/view/80792/S1Zxb9bY?version=latest)
+
+## User
+Base Api: `/user`
+
+| endpoint | method | description | auth header |
+| - | - | - | - |
+| / | POST | Create New User | no |
+| /login | POST | User Login | no |
+| / | GET | Fetch Own User Data | yes |
+| /:userId | GET | Fetch User Data by userId | yes |
+
+
+
+## Topic
+Base Api: `/topic`
+
+| endpoint | method | description | auth header |
+| - | - | - | - |
+| / | POST | Create New Topic | yes |
+| / | PUT | Update Topic Data | yes |
+| /:topicId | GET | Fetch Topic Data by topicId | yes |
+
+
+## Resources
+Base Api: `/resource`
+
+| endpoint | method | description | auth header |
+| - | - | - | - |
+| / | POST | Create New Resource Link | yes |
+| / | PUT | Update Resource Data | yes |
+| /:resourceId | GET | Fetch Resource Data by resourceId | yes |
+
+## AmosGame
+Base Api: `/game`
+
+| endpoint | method | description | auth header |
+| - | - | - | - |
+| / | POST | Create New UAG (Unlimited Amos Game) | yes |
+| / | PUT | Update Game Data | yes |
+| /:gameId | GET | Fetch Amos Game Data by gameId | yes |
+
+
