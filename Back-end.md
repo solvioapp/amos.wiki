@@ -26,6 +26,7 @@ Base Api: `/user`
 | /login | POST | User Login | no |
 | / | GET | Fetch Own User Data | yes |
 | /:userId | GET | Fetch User Data by userId | yes |
+| /:userId | PUT | Update User Data by userId | yes |
 
 
 
@@ -35,7 +36,7 @@ Base Api: `/topic`
 | endpoint | method | description | auth header |
 | - | - | - | - |
 | / | POST | Create New Topic | yes |
-| / | PUT | Update Topic Data | yes |
+| /:topicId | PUT | Update Topic Data | yes |
 | /:topicId | GET | Fetch Topic Data by topicId | yes |
 
 
@@ -45,7 +46,7 @@ Base Api: `/resource`
 | endpoint | method | description | auth header |
 | - | - | - | - |
 | / | POST | Create New Resource Link | yes |
-| / | PUT | Update Resource Data | yes |
+| /:resourceId | PUT | Update Resource Data | yes |
 | /:resourceId | GET | Fetch Resource Data by resourceId | yes |
 
 ## AmosGame
@@ -54,7 +55,7 @@ Base Api: `/game`
 | endpoint | method | description | auth header |
 | - | - | - | - |
 | / | POST | Create New UAG (Unlimited Amos Game) | yes |
-| / | PUT | Update Game Data | yes |
+| /:gameId | PUT | Update Game Data | yes |
 | /:gameId | GET | Fetch Amos Game Data by gameId | yes |
 
 
