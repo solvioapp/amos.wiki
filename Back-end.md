@@ -59,5 +59,7 @@ Base Api: `/game`
 | / | POST | Create New UAG (Unlimited Amos Game) | yes |
 | /:gameId | PUT | Update Game Data | yes |
 | /:gameId | GET | Fetch Amos Game Data by gameId | yes |
+| /:gameId/vote | POST | Vote on Amos Game Data by gameId | yes |
+| /:gameId/vote | GET | Fetch Votes for Amos Game Data by gameId | yes |
 
 
