@@ -7,7 +7,7 @@
 Version: `v1`
 
 #### Response Structure
-```json
+```
 {
     "success": true,        // true or false | boolean
     "statusCode": 200,      // Follow [HTTP Status Code](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
