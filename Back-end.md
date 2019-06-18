@@ -62,4 +62,11 @@ Base Api: `/game`
 | /:gameId/vote | POST | Vote on Amos Game Data by gameId | yes |
 | /:gameId/vote | GET | Fetch Votes for Amos Game Data by gameId | yes |
 
+## Notification
+Base Api: `/notification`
+
+| endpoint | method | description | auth header |
+| - | - | - | - |
+| / | GET | Fetch all notifications | yes |
+| /read | POST | Read an existing notification | yes |
 
