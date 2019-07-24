@@ -26,7 +26,6 @@ Base Api: `/user`
 | - | - | - | - |
 | / | POST | Create New User | no |
 | /login | POST | User Login | no |
-| / | GET | Fetch Own User Data | yes |
 | /:userId | GET | Fetch User Data by userId | yes |
 | /:userId | PUT | Update User Data by userId | yes |
 
@@ -40,6 +39,7 @@ Base Api: `/topic`
 | / | POST | Create New Topic | yes |
 | /:topicId | PUT | Update Topic Data | yes |
 | /:topicId | GET | Fetch Topic Data by topicId | yes |
+| /:topicId | DELETE | Delete Topic Data by topicId | yes |
 
 
 ## Resources
