@@ -47,8 +47,6 @@ Base Api: `/resource`
 
 | endpoint | method | description | auth header |
 | - | - | - | - |
-| / | POST | Create New Resource Link | yes |
-| /:resourceId | PUT | Update Resource Data | yes |
 | /:resourceId | GET | Fetch Resource Data by resourceId | yes |
 
 ## AmosGame
@@ -57,7 +55,7 @@ Base Api: `/game`
 | endpoint | method | description | auth header |
 | - | - | - | - |
 | / | POST | Create New UAG (Unlimited Amos Game) | yes |
-| /:gameId | PUT | Update Game Data | yes |
+| / | GET | Fetch all Amos Games | yes |
 | /:gameId | GET | Fetch Amos Game Data by gameId | yes |
 | /:gameId/vote | POST | Vote on Amos Game Data by gameId | yes |
 | /:gameId/vote | GET | Fetch Votes for Amos Game Data by gameId | yes |
