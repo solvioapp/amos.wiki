@@ -38,6 +38,7 @@ Base Api: `/topic`
 | - | - | - | - |
 | / | POST | Create New Topic | yes |
 | /:topicId | PUT | Update Topic Data | yes |
+| /| GET | Fetch all Topics | yes |
 | /:topicId | GET | Fetch Topic Data by topicId | yes |
 | /:topicId | DELETE | Delete Topic Data by topicId | yes |
 
@@ -47,6 +48,7 @@ Base Api: `/resource`
 
 | endpoint | method | description | auth header |
 | - | - | - | - |
+| / | GET | Fetch all Resources | yes |
 | /:resourceId | GET | Fetch Resource Data by resourceId | yes |
 
 ## AmosGame
